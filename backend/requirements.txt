@@ -194,7 +194,7 @@ mkl_random @ file:///croot/mkl_random_1725370241878/work
 ml_dtypes @ file:///croot/ml_dtypes_1722369114743/work
 more-itertools @ file:///croot/more-itertools_1727185441804/work
 mpmath @ file:///work/perseverance-python-buildout/croot/mpmath_1698864994882/work
-msgpack==1.1.0
+msgpack==1.2.3
 multidict @ file:///croot/multidict_1701096859099/work
 multipledispatch @ file:///work/perseverance-python-buildout/croot/multipledispatch_1698846147141/work
 mypy @ file:///croot/mypy-split_1725573876658/work
