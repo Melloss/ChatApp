@@ -328,7 +328,7 @@ smmap @ file:///tmp/build/80754af9/smmap_1611694433573/work
 sniffio @ file:///croot/sniffio_1705431295498/work
 snowballstemmer @ file:///tmp/build/80754af9/snowballstemmer_1637937080595/work
 sortedcontainers @ file:///tmp/build/80754af9/sortedcontainers_1623949099177/work
-soupsieve==2.6
+soupsieve==4.0
 Sphinx @ file:///croot/sphinx_1718275386998/work
 sphinxcontrib-applehelp @ file:///home/ktietz/src/ci/sphinxcontrib-applehelp_1611920841464/work
 sphinxcontrib-devhelp @ file:///home/ktietz/src/ci/sphinxcontrib-devhelp_1611920923094/work
