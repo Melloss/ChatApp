@@ -112,7 +112,7 @@ googleapis-common-protos==1.66.0
 greenlet @ file:///croot/greenlet_1702059959679/work
 grpcio==1.69.0
 grpcio-status==1.69.0
-h11==0.14.0
+h11==0.16.0
 h5py @ file:///croot/h5py_1715094721489/work
 HeapDict @ file:///Users/ktietz/demo/mc3/conda-bld/heapdict_1630598515714/work
 holoviews @ file:///croot/holoviews_1720533861358/work
