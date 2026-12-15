@@ -87,7 +87,7 @@ et-xmlfile @ file:///work/perseverance-python-buildout/croot/et_xmlfile_16988681
 executing @ file:///opt/conda/conda-bld/executing_1646925071911/work
 fastapi==0.68.2
 fastjsonschema @ file:///work/perseverance-python-buildout/croot/python-fastjsonschema_1698846742882/work
-filelock==3.16.1
+filelock==4.3.0
 firebase-admin==6.6.0
 flake8 @ file:///croot/flake8_1708965256870/work
 Flask @ file:///croot/flask_1716545870149/work
